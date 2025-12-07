@@ -4,10 +4,10 @@
 # / /___/ __/ / _, _/ /___
 #/_____/_/   /_/ |_|\____/
 
-set previewer ctpv
-set cleaner ctpvclear
-&ctpv -s $id
-&ctpvquit $id
+set previewer ./ctpv/ctpv
+set cleaner ./ctpv/ctpvclear
+&./ctpv/ctpv -s $id
+&./ctpv/ctpvquit $id
 
 # Basic Settings
 set ignorecase true
